@@ -11,7 +11,7 @@ st.title("HDB Resale Price Prediction")
 
 ## Define the input options
 towns = ['Bedok', 'Punggol', 'Tampines']
-flat_types = ['2 ROOM', '3 ROOM', '4 ROOM', '5 ROOM']0
+flat_types = ['2 ROOM', '3 ROOM', '4 ROOM', '5 ROOM']
 storey_ranges = ['01 TO 03', '04 TO 06', '07 TO 09']
 
 
@@ -70,4 +70,5 @@ st.markdown(
     </style>
     """,
     unsafe_allow_html=True
+
 )
